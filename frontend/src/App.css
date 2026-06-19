@@ -1,0 +1,43 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Outfit", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #FAFAF8;
+  color: #1A2B1D;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(76, 175, 80, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(76, 175, 80, 0.5);
+}
+
+/* Shopify buy button overrides */
+.shopify-buy-wrapper {
+  width: 100%;
+}
+.shopify-buy-frame--product {
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+.shopify-buy__btn {
+  letter-spacing: 0.05em !important;
+}
